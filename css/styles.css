@@ -187,7 +187,7 @@ form .boton { border: 0; cursor: pointer; font-size: 16px; }
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 200px) {
   .contacto { grid-template-columns: 1fr; }
 }
 
