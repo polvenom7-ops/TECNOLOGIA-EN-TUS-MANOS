@@ -210,8 +210,8 @@ form .boton { border: 0; cursor: pointer; font-size: 16px; }
   50% { translate: 0 -18px; }
 }
 
-@media (max-width: 760px) {
-  .escenario { height: 380px; }
+@media (max-width: 200px) {
+  .escenario { height: 150px; }
   .cel { width: 140px; height: 290px; border-radius: 26px; }
   .pant { padding-top: 100px; border-radius: 19px; }
   .pant strong { font-size: 24px; }
