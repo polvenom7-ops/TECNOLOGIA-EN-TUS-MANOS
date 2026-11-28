@@ -195,7 +195,7 @@ form .boton { border: 0; cursor: pointer; font-size: 16px; }
 
 .cel {
   position: absolute;
-  width:300px;
+  width:190px;
   height: auto;
   filter: drop-shadow(0 30px rgba(0, 0, 0, 0.6));
   animation: flotar 6s ease-in-out infinite;
