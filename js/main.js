@@ -58,7 +58,484 @@ var celulares = [
       "Batería": "5000 mAh",
       "Garantía": "6 meses"
     }
-  }
+  },
+  {
+    nombre: "Xiaomi 12", marca: "XIAOMI", detalle: "256 GB . 8 GB RAM", precio: 1099,
+    foto: "x12.jpg",
+    galeria: ["x12.jpg"],
+    descripcion: "muy buen equipo para el uso diario",
+    specs: {
+      "pantalla": "6.28 1080x2400 pixels",
+      "Memoria": "256 GB",
+      "RAM": "8 GB",
+      "Cámara": "50 MP",
+      "Bateria": "4500 mAh",
+   }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor x5d", marca: "HONOR", detalle: "64 GB . 4 GB RAM", precio: 450,
+    foto: "x5d.jpg",
+    galeria: ["x5d.jpg"],
+    descripcion: "disponinle",
+    specs:{
+      "pantalla": "6.74 720x1600 pixels",
+      "Memoria": "64 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "5260 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor Choice t10", marca: "HONOR", detalle: "4 GB . 128 GB", precio: 500,
+    foto: "t10.jpg",
+    galeria: ["t10.jpg"],
+    descripcion: "Nuevo choice t10",
+    specs:{
+      "pantalla": "6.75 720x1600 pixels",
+      "Memoria": "128 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "5000mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor play 20A", marca:"HONOR", detalle: "256 GB . 8 GB RAM", precio: 559,
+    foto: "p20.jpg",
+    galeria: ["p20.jpg"],
+    descripcion: "con una pantalla trasera",
+    specs:{
+      "pantalla": "6.9 720x1600 pixels",
+      "Memoria": "256 GB",
+      "RAM": "4 GB",
+      "Cámara": "13 MP",
+      "Bateria": "6000 mAh",
+
+    }
+  },
+  {
+    nombre: "Honor x5c", marca: "HONOR", detalle: "4 GB x 64 GB", precio: 450,
+    foto: "x5c.jpg",
+    galeria: ["x5c.jpg"],
+    descripcion: "Al alcance de  tu bolsillo",
+    specs:{
+      "pantalla": "6.74 720x1600 pixels",
+      "Memoria": "64 GB",
+      "RAM": "4 GB",
+      "Cámara": "50 MP",
+      "Bateria": "5260mAh",
+
+    }
+  },
+  {
+    nombre: "Magic 8 lite", marca: "HONOR", detalle: "8 GB .512 GB", precio: 1599,
+    foto: "m8l.jpg",
+    galeria: ["m8l.jpg"],
+    descripcion: "Para mayor durabilidad y resistencia",
+    specs:{
+      "pantalla": "6.79 1200x2640 pixels",
+      "Memoria": "512 GB",
+      "RAM": "8 GB",
+      "Cámara": "108 MP",
+      "Bateria": "7500mAh"
+
+    }
+  },
+  {
+    nombre: "SamsungGalaxy A16", marca: "SAMSUNG", detalle: "4 GB . 128 GB", precio: 529,
+    foto: "a16.jpg",
+    galeria: ["a16.jpg"],
+    descripcion: "para los  amantes del samnsung",
+    specs:{
+      "pantalla": "6.7 1080x2340 pixels",
+      "Memoria": "128 GB",
+      "RAM": "4 GB",
+      "Cámara": "50 MP",
+      "Bateria": "5000 mAh",
+
+    }
+  },
+  
+
 ];
 
 var RUTA = "img/productos/";

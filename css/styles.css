@@ -176,8 +176,8 @@ form .boton { border: 0; cursor: pointer; font-size: 16px; }
 
 .wa {
   position: fixed;
-  right: 100px;
-  bottom: 120px;
+  right: 50px;
+  bottom: 69px;
   padding: 14px 20px;
   border-radius: 999px;
   background: #1FAF5A;
