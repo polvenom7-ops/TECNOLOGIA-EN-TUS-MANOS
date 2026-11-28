@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/styles.css"> *
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title> GLOBAL TECNOLOGY E.I.R.L. </title>
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a class="logo" href="#inicio">
+            <span class="logo-iniciales">IG</span>
+            <span>GLOBAL TECNOLOGY<br> E.I.R.L.</span>
+        </a>
+        <nav class="menu">
+            <a href="#catalogo">Catálogo</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        </header>
+        <main id="inicio">
+
+  <section class="portada">
+    <div class="portada-texto">
+      <h1>Tecnología que se siente, directo del importador.</h1>
+      <p>Celulares nuevos sellados y acsesorios , con garantía y comprobante, en Pichanaki.</p>
+      <div class="botones">
+        <a class="boton" href="#catalogo">Ver catálogo</a>
+        <a class="boton boton-claro" href="#contacto">Cómo llegar</a>
+      </div>
+    </div>
+    
+   <div class="escenario" aria-hidden="true">
+      <img class="cel c1" src="img/portada/cel-1.png" alt="">
+      <img class="cel c2" src="img/portada/cel-2.png" alt="">
+      <img class="cel c3" src="img/portada/cel-3.png" alt="">
+    </div>
+  </section>
+
+  <div class="cinta" aria-hidden="true">
+    <div class="cinta-fila" id="cinta">
+      <span>Samsung</span><span>Itel</span><span>Redmi</span><span>Motorola</span>
+      <span>Honor</span><span>Tecno</span><span>Infinix</span><span>Oppo</span>
+    </div>
+  </div>
+
+  <section class="catalogo" id="catalogo">
+    <h2>Catálogo de celulares</h2>
+    <p class="sub">Consulta el stock por WhatsApp. Precios referenciales.</p>
+    <div class="lista" id="lista"></div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <div>
+      <h2>Visítanos o escríbenos</h2>
+      <p><strong>Dirección:</strong> Pichanaki, Junín, Perú</p>
+      <p><strong>Horario:</strong> Lunes a domingo, de 8:00 a. m. a 9:00 p. m.</p>
+      <p><strong>WhatsApp:</strong> +51 999 999 999</p>
+    </div>
+    <form id="formulario">
+      <label>Tu nombre
+        <input id="f-nombre" required>
+      </label>
+      <label>Modelo que buscas
+        <input id="f-modelo" placeholder="Ej. Galaxy A15">
+      </label>
+      <label>Mensaje
+        <textarea id="f-mensaje" rows="3"></textarea>
+      </label>
+      <button class="boton" type="submit">Enviar por WhatsApp</button>
+    </form>
+  </section>
+
+</main>
+
+</main>
+<dialog class="detalle" id="detalle">
+  <button class="cerrar" id="cerrar" type="button" aria-label="Cerrar">×</button>
+  <div class="detalle-grid">
+    <div class="detalle-fotos">
+      <img id="d-foto" src="" alt="">
+      <div class="miniaturas" id="d-mini"></div>
+    </div>
+    <div class="detalle-info">
+      <small id="d-marca"></small>
+      <h3 id="d-nombre"></h3>
+      <p class="precio" id="d-precio"></p>
+      <p id="d-desc"></p>
+      <table id="d-specs"></table>
+      <a class="boton" id="d-wa" href="#" target="_blank">Consultar por WhatsApp</a>
+    </div>
+  </div>
+</dialog>
+<footer class="pie">
+  <p>© 2026 IMPORTACIONES GLOBALES TECNOLOGY E.I.R.L. Todos los derechos reservados.</p>
+</footer>
+
+<a class="wa" href="https://wa.me/51999999999" target="_blank">WhatsApp</a>
+    <script src="js/main.js"></script>
+</body>
+</html>
