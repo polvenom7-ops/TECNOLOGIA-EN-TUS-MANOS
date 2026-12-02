@@ -184,8 +184,8 @@ var celulares = [
   },
   {
     nombre: "Meizu  Note 21 pro", marca:"MEIZU", detalle: "256 GB . 8 GB RAM", precio: 559,
-    foto: "FM21.jpg",
-    galeria: ["GM21.jpg"],
+    foto: "fm21.jpg",
+    galeria: ["gm21.jpg"],
     descripcion: "IDEAL PARA USO DIARIO",
     specs:{
       "pantalla": "6.78 1080x2400 pixels",
@@ -199,8 +199,8 @@ var celulares = [
   },
   {
     nombre: "POCO C71 ", marca:"XIAOMI", detalle: "128 GB . 4+4 GB RAM", precio: 559,
-    foto: "FC71.jpg",
-    galeria: ["GC71.jpg"],
+    foto: "fc71.jpg",
+    galeria: ["gc71.jpg"],
     descripcion: "LA NUEVA ERA DE POCO",
     specs:{
       "pantalla": "6.88 720x1640 pixels",
@@ -214,8 +214,8 @@ var celulares = [
   },
   {
     nombre: "ITEL A50Cs", marca:"ITEL", detalle: "64 GB . 2+4 GB RAM", precio: 350,
-    foto: "FI50.jpg",
-    galeria: ["GI50.jpg"],
+    foto: "fi50.jpg",
+    galeria: ["gi50.jpg"],
     descripcion: "Bueno Bonito Barato",
     specs:{
       "pantalla": "6.56 540x1208 pixels",
@@ -229,8 +229,8 @@ var celulares = [
   },
   {
     nombre: "REDMI 17", marca:"XIAOMI", detalle: "256 GB / 4+4 GB RAM", precio: 820,
-    foto: "F17.jpg",
-    galeria: ["G17.jpg"],
+    foto: "f17.jpg",
+    galeria: ["g17.jpg"],
     descripcion: "MAS BATERIA MAS CONEXION",
     specs:{
       "pantalla": "6.9 720x1600 pixels",
@@ -244,8 +244,8 @@ var celulares = [
   },
   {
     nombre: "CHOICE T10", marca:"HONOR", detalle: "128 GB / 4+4 GB RAM", precio: 599,
-    foto: "FCH10.jpg",
-    galeria: ["GCH10.jpg"],
+    foto: "fch10.jpg",
+    galeria: ["gch10.jpg"],
     descripcion: "honor siempre al alcance",
     specs:{
       "pantalla": "6.75 720x1600 pixels",
@@ -259,8 +259,8 @@ var celulares = [
   },
   {
     nombre: "Honor X5C PLUS", marca:"HONOR", detalle: "128 GB / 4+4 GB RAM", precio: 629,
-    foto: "FX5C.jpg",
-    galeria: ["GX5C.jpg"],
+    foto: "fx5c.jpg",
+    galeria: ["gx5c.jpg"],
     descripcion: "PLUS",
     specs:{
       "pantalla": "6.74 720x1600 pixels",
@@ -274,8 +274,8 @@ var celulares = [
   },
   {
     nombre: "OUKITEL C66", marca:"OUKITEL", detalle: "128 GB /  4GB RAM", precio: 650,
-    foto: "FOU66.jpg",
-    galeria: ["GOU66.jpg"],
+    foto: "fou66.jpg",
+    galeria: ["gou66.jpg"],
     descripcion: "CON LA FORMA PERFECTA",
     specs:{
       "pantalla": "6.73 720x1640 pixels",
@@ -303,8 +303,8 @@ var celulares = [
   },
   {
     nombre: "OUKITEL C68 PLUS", marca:"OPUKITEL", detalle: "512 GB . 8+24 GB RAM", precio: 680,
-    foto: "FC68.jpg",
-    galeria: ["GC68.jpg"],
+    foto: "fc68.jpg",
+    galeria: ["gc68.jpg"],
     descripcion: "con una pantalla trasera 1.81 PULGADAS",
     specs:{
       "pantalla": "7.2 720x1600 pixels",
@@ -318,8 +318,8 @@ var celulares = [
   },
   {
     nombre: "SKY ROCK 2", marca:"SKY", precio: 80,
-    foto: "FSKY.jpg",
-    galeria: ["GSKY.jpg"],
+    foto: "fsky.jpg",
+    galeria: ["gsky.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "1.77 128X160 pixels",
@@ -333,8 +333,8 @@ var celulares = [
   },
   {
     nombre: "LOGIC A8", marca:"LOGIC", precio: 79,
-    foto: "FLA8.jpg",
-    galeria: ["GLA8.jpg"],
+    foto: "fla8.jpg",
+    galeria: ["gla8.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "1.77 128x160 pixels",
@@ -348,8 +348,8 @@ var celulares = [
   },
   {
     nombre: "IPRO K6", marca:"IPRO", precio: 120,
-    foto: "FIP.jpg",
-    galeria: ["GIP.jpg"],
+    foto: "fip.jpg",
+    galeria: ["gip.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "1.77 120x160 pixels",
@@ -363,8 +363,8 @@ var celulares = [
   },
   {
     nombre: "IPRO L183s", marca:"IPRO", precio: 119,
-    foto: "FIPL.jpg",
-    galeria: ["GIPL.jpg"],
+    foto: "fipl.jpg",
+    galeria: ["gipl.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "1.77 120x160 pixels",
@@ -378,8 +378,8 @@ var celulares = [
   },
   {
     nombre: "VERYKOOL I880", marca:"VERYKOOL",  precio: 150,
-    foto: "FVERY.jpg",
-    galeria: ["GVERY.jpg"],
+    foto: "fvery.jpg",
+    galeria: ["gvery.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "2.4 120x160 pixels",
@@ -393,8 +393,8 @@ var celulares = [
   },
   {
     nombre: "VERYKOOL I660", marca:"VERYKOOL",  precio: 129,
-    foto: "FI660.jpg",
-    galeria: ["GI66.jpg"],
+    foto: "fi660.jpg",
+    galeria: ["gi66.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "2.4 120x160 pixels",
@@ -408,8 +408,8 @@ var celulares = [
   },
   {
     nombre: "BLU BOLD", marca:"BLU", precio: 79,
-    foto: "FBLU.jpg",
-    galeria: ["pGBLU.jpg"],
+    foto: "fblu.jpg",
+    galeria: ["gblu.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "1.77 120x160 pixels",
@@ -423,8 +423,8 @@ var celulares = [
   },
   {
     nombre: "ISWAG PARACHUTE", marca:"ISWAG", precio: 120,
-    foto: "FIS.jpg",
-    galeria: ["HIS.jpg"],
+    foto: "fis.jpg",
+    galeria: ["gis.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "2.1 120x160 pixels",
@@ -438,8 +438,8 @@ var celulares = [
   },
   {
     nombre: "PROLINK NEO3G", marca:"PROLINK", precio: 99,
-    foto: "FNEO.jpg",
-    galeria: ["GNEO.jpg"],
+    foto: "fneo.jpg",
+    galeria: ["gneo.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "1.77 120x160 pixels",
@@ -453,8 +453,8 @@ var celulares = [
   },
   {
     nombre: "LESIA SMART", marca:"LESIA", precio: 120,
-    foto: "FSM.jpg",
-    galeria: ["GSM.jpg"],
+    foto: "fsm.jpg",
+    galeria: ["gsm.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "2.4 120x160 pixels",
@@ -468,8 +468,8 @@ var celulares = [
   },
   {
     nombre: "CORN GT50", marca:"CORN",  precio: 150,
-    foto: "FGT.jpg",
-    galeria: ["GGT.jpg"],
+    foto: "fgt.jpg",
+    galeria: ["ggt.jpg"],
     descripcion: "CELULAR BASICO",
     specs:{
       "pantalla": "2.4 120x160 pixels",
@@ -483,8 +483,8 @@ var celulares = [
   },
   {
     nombre: "POWER K pro", marca:"POWER K",  precio: 179,
-    foto: "FPO.jpg",
-    galeria: ["GPO.jpg"],
+    foto: "fpo.jpg",
+    galeria: ["gpo.jpg"],
     descripcion: "CELULAR BASICO CON TECLAS",
     specs:{
       "pantalla": "3.5 120x160 pixels",
@@ -498,8 +498,8 @@ var celulares = [
   },
   {
     nombre: "LESIA L176", marca:"LESIA", precio: 79,
-    foto: "FL76.jpg",
-    galeria: ["GL76.jpg"],
+    foto: "fl76.jpg",
+    galeria: ["gl76.jpg"],
     descripcion: "CELULAR BASICO CON TECLAS",
     specs:{
       "pantalla": "1.77 120x160 pixels",
@@ -513,8 +513,8 @@ var celulares = [
   },
   {
     nombre: "LESIA L179", marca:"LESIA", precio: 79,
-    foto: "F79.jpg",
-    galeria: ["G79.jpg"],
+    foto: "f79.jpg",
+    galeria: ["g79.jpg"],
     descripcion: "CELULAR BASICO CON TECLAS",
     specs:{
       "pantalla": "1.77 120x160 pixels",
@@ -528,8 +528,8 @@ var celulares = [
   },
   {
     nombre: "NOKIA 110 4G", marca:"NOKIA",  precio: 189,
-    foto: "FNOK.jpg",
-    galeria: ["HNOK.jpg"],
+    foto: "fnok.jpg",
+    galeria: ["gnok.jpg"],
     descripcion: "CELULAR BASICO NOKIA",
     specs:{
       "pantalla": "2.0 120x160 pixels",
@@ -558,11 +558,11 @@ var celulares = [
   {
     nombre: "Magic 8 lite", marca: "HONOR", detalle: "8 GB .512 GB", precio: 1599,
     foto: "m8l.jpg",
-    galeria: ["m8l.jpg"],
+    galeria: ["g8l.jpg"],
     descripcion: "Para mayor durabilidad y resistencia",
     specs:{
       "pantalla": "6.79 1200x2640 pixels",
-      "Memoria": "512 GB",
+      "Memoria": "512 GB/256 GB",
       "RAM": "8 GB",
       "Cámara": "108 MP",
       "Bateria": "7500mAh"
@@ -572,7 +572,7 @@ var celulares = [
   {
     nombre: "SamsungGalaxy A16", marca: "SAMSUNG", detalle: "4 GB . 128 GB", precio: 529,
     foto: "a16.jpg",
-    galeria: ["a16.jpg"],
+    galeria: ["g16.jpg"],
     descripcion: "para los  amantes del samnsung",
     specs:{
       "pantalla": "6.7 1080x2340 pixels",
@@ -587,7 +587,7 @@ var celulares = [
     nombre:"ACCESORIOS Y MICAS",
     foto:"fac.jpg",
     galeria: ["gac.jpg"],
-    DESCRIPCION:"PARA TODAS LAS MARCAS Y MODELOS",
+    descripcion:"PARA TODAS LAS MARCAS Y MODELOS",
     specs:{
       "cargadores":"samsung/iphone/redmi/etc",
       "carcasas":"todas las marcas y modelos",
