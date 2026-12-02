@@ -139,7 +139,7 @@ var celulares = [
   },
   {
     nombre: "Samsung A07", marca:"SAMSUNG", detalle: "64 GB . 4 GB RAM", precio: 520,
-    foto: "A07.jpg",
+    foto: "a07.jpg",
     galeria: ["g07.jpg"],
     descripcion: "energia en tus manos",
     specs:{
