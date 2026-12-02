@@ -8,6 +8,10 @@
    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <div class="marco-navidad" aria-hidden="true">
+    <div class="nieve" id="nieve" aria-hidden="true"></div>
+  <div class="luces" id="luces"></div>
+</div>
     <header class="encabezado">
         <a class="logo" href="#inicio">
             <span class="logo-iniciales">IG</span>
@@ -57,7 +61,7 @@
       <p><strong>Dirección:</strong> Pichanaki, Junín, Perú</p>
       <P><strong>AV:</strong> Av,Micaela Bastidas, nro 190
       <p><strong>Horario:</strong> Lunes a domingo, de 8:00 a. m. a 9:00 p. m.</p>
-      <p><strong>WhatsApp:</strong> +51 927180642/+51 98118426 </p>
+      <p><strong>WhatsApp:</strong> +51 927 180 642/+51 981 318 426 </p>
     </div>
     <form id="formulario">
       <label>Tu nombre
@@ -92,6 +96,12 @@
       <a class="boton" id="d-wa" href="#" target="_blank">Consultar por WhatsApp</a>
     </div>
   </div>
+</dialog>
+<dialog class="elegir" id="elegir">
+  <button class="cerrar" id="elegir-cerrar" type="button" aria-label="Cerrar">×</button>
+  <h3>¿Con quién quieres hablar?</h3>
+  <p>Elige uno de nuestros números de WhatsApp.</p>
+  <div class="elegir-lista" id="elegir-lista"></div>
 </dialog>
 <footer class="pie">
   <p>© 2026 IMPORTACIONES GLOBALES TECNOLOGY E.I.R.L. Todos los derechos reservados.</p>

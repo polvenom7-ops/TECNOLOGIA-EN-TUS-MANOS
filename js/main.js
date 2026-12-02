@@ -1,7 +1,10 @@
-var NUMERO = "51999999999";
+var NUMEROS = [
+  { nombre: "Renata Liz", numero: "51927180642" },
+  { nombre: "Azumi", numero: "51981318426" }
+];
+var NUMERO = NUMEROS[0].numero;
 
-// Para cada celular: foto principal, galería (opcional), descripción y ficha técnica.
-// Estos datos son de ejemplo: verifícalos con la caja o ficha de cada equipo.
+
 var celulares = [
   {
     nombre: "Redmi 15C", marca: "XIAOMI", detalle: "256 GB · 8 GB RAM", precio: 720,
@@ -600,7 +603,7 @@ var celulares = [
 var RUTA = "img/productos/";
 var lista = document.getElementById("lista");
 
-// Tarjetas del catálogo
+
 lista.innerHTML = celulares.map(function (c, i) {
   var mensaje = encodeURIComponent("Hola, quiero consultar por el " + c.nombre);
   return `
@@ -616,7 +619,7 @@ lista.innerHTML = celulares.map(function (c, i) {
     </article>`;
 }).join("");
 
-// Ventana de detalle
+
 var dlg = document.getElementById("detalle");
 var dFoto = document.getElementById("d-foto");
 var dMini = document.getElementById("d-mini");
@@ -637,7 +640,7 @@ function abrir(i) {
   document.getElementById("d-wa").href =
     "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent("Hola, quiero consultar por el " + c.nombre);
 
-  // Miniaturas (solo si hay más de una foto)
+  
   dMini.innerHTML = "";
   if (fotos.length > 1) {
     fotos.forEach(function (f, n) {
@@ -657,7 +660,7 @@ function abrir(i) {
 }
 
 lista.addEventListener("click", function (e) {
-  if (e.target.closest("a")) return; // el botón Consultar abre WhatsApp
+  if (e.target.closest("a")) return; 
   var t = e.target.closest(".tarjeta");
   if (t) abrir(+t.dataset.i);
 });
@@ -669,13 +672,13 @@ lista.addEventListener("keydown", function (e) {
 document.getElementById("cerrar").onclick = function () { dlg.close(); };
 dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
 
-// Formulario de contacto
+// Formulario contacto
 document.getElementById("formulario").addEventListener("submit", function (e) {
   e.preventDefault();
   var texto = "Hola, soy " + document.getElementById("f-nombre").value +
     ". Busco: " + (document.getElementById("f-modelo").value || "un celular") +
     ". " + document.getElementById("f-mensaje").value;
-  window.open("https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(texto), "_blank");
+  elegirWhatsApp(texto);
 });
 
 // Cinta de marcas
@@ -696,4 +699,44 @@ document.querySelectorAll(".catalogo h2, .sub, .tarjeta, .contacto > *").forEach
   el.classList.add("oculto");
   observador.observe(el);
 });
+// Luces navideñas
+var luces = document.getElementById("luces");
+for (var i = 0; i < 30; i++) {
+  luces.appendChild(document.createElement("span"));
+}
+// Nieve
+var nieve = document.getElementById("nieve");
+for (var n = 0; n < 40; n++) {
+  var copo = document.createElement("span");
+  copo.className = "copo";
+  copo.textContent = "❄";
+  copo.style.left = Math.random() * 100 + "%";
+  copo.style.fontSize = 10 + Math.random() * 16 + "px";
+  copo.style.opacity = 0.5 + Math.random() * 0.5;
+  copo.style.animationDuration = 7 + Math.random() * 8 + "s";
+  copo.style.animationDelay = "-" + Math.random() * 12 + "s";
+  nieve.appendChild(copo);
+}
+// Elegir con qué WhatsApp hablar
+var dlgWa = document.getElementById("elegir");
+
+function elegirWhatsApp(mensaje) {
+  document.getElementById("elegir-lista").innerHTML = NUMEROS.map(function (n) {
+    return '<a class="boton" target="_blank" rel="noopener" href="https://wa.me/' + n.numero +
+      '?text=' + encodeURIComponent(mensaje) + '">' + n.nombre + ' · +' + n.numero + '</a>';
+  }).join("");
+  dlgWa.showModal();
+}
+
+// Cualquier enlace de WhatsApp de la página abre la ventana para elegir
+document.addEventListener("click", function (e) {
+  var a = e.target.closest('a[href^="https://wa.me/"]');
+  if (!a || a.closest("#elegir")) return;
+  e.preventDefault();
+  var texto = new URL(a.href).searchParams.get("text") || "Hola, quiero más información";
+  elegirWhatsApp(texto);
+});
+
+document.getElementById("elegir-cerrar").onclick = function () { dlgWa.close(); };
+dlgWa.addEventListener("click", function (e) { if (e.target === dlgWa) dlgWa.close(); });
 

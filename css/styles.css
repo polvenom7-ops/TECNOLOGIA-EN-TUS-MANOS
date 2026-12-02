@@ -337,3 +337,118 @@ body:has(dialog[open]) { overflow: hidden; }
   .detalle-fotos { padding: 48px 20px 20px; }
   #d-foto { max-height: 260px; }
 }
+/* Deja espacio arriba para las luces */
+body { padding-top: 26px; }
+
+.marco-navidad {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  border: 10px solid transparent;
+  border-image: repeating-linear-gradient(
+    45deg,
+    #C8102E 0 14px,
+    #ffffff 14px 28px,
+    #0B7A3B 28px 42px,
+    #ffffff 42px 56px
+  ) 10;
+}
+
+/* Árbol y regalo en las esquinas de abajo */
+.marco-navidad::before,
+.marco-navidad::after {
+  position: absolute;
+  bottom: 6px;
+  font-size: 34px;
+}
+.marco-navidad::before { content: "🎄"; left: 8px; }
+.marco-navidad::after  { content: "🎁"; right: 8px; }
+
+/* Luces */
+.luces {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+.luces span {
+  position: relative;
+  width: 12px;
+  height: 17px;
+  margin-top: 6px;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  animation: brillo 1.6s ease-in-out infinite;
+}
+
+.luces span::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 3px;
+  width: 6px;
+  height: 6px;
+  background: #3a3a3a;
+  border-radius: 2px;
+}
+
+.luces span:nth-child(4n+1) { background: #E5322D; color: #E5322D; }
+.luces span:nth-child(4n+2) { background: #FFC83D; color: #FFC83D; animation-delay: .4s; }
+.luces span:nth-child(4n+3) { background: #1FAF5A; color: #1FAF5A; animation-delay: .8s; }
+.luces span:nth-child(4n+4) { background: #2F9BFF; color: #2F9BFF; animation-delay: 1.2s; }
+
+@keyframes brillo {
+  0%, 100% { opacity: .45; box-shadow: 0 0 2px currentColor; }
+  50% { opacity: 1; box-shadow: 0 0 14px 3px currentColor; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .luces span { animation: none; }
+}
+/* Nieve */
+.nieve {
+  position: fixed;
+  inset: 0;
+  z-index: 49;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.copo {
+  position: absolute;
+  top: -30px;
+  color: #fff;
+  text-shadow: 0 0 3px #5C8DFF, 0 0 7px #5C8DFF;
+  animation: caer linear infinite;
+}
+
+@keyframes caer {
+  from { transform: translate(0, -30px) rotate(0deg); }
+  to   { transform: translate(40px, 105vh) rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nieve { display: none; }
+}
+.elegir {
+  width: min(380px, 92vw);
+  padding: 30px 24px 26px;
+  border: 0;
+  border-radius: 22px;
+  background: #fff;
+  color: #0B1230;
+  text-align: center;
+}
+
+.elegir::backdrop {
+  background: rgba(7, 11, 26, 0.7);
+  backdrop-filter: blur(4px);
+}
+
+.elegir h3 { margin: 0 0 6px; font-size: 24px; }
+.elegir p { margin: 0 0 18px; color: #5A6686; }
+.elegir-lista { display: grid; gap: 10px; }
+.elegir-lista .boton { background: #1FAF5A; text-align: center; }
